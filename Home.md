@@ -1,5 +1,10 @@
 # References and interesting material
 
+- [CHI GESTISCE 
+DAVVERO IL 
+MERCATO AIRBNB? Gli affitti brevi in Italia dal 
+2017 al 2024](https://www.google.it/url?sa=t&source=web&rct=j&opi=89978449&url=https://full.polito.it/wp-content/uploads/2025/03/Report-ITALIA.pdf&ved=2ahUKEwjopbOmpJCQAxUrhP0HHaH-E2wQFnoECCMQAQ&usg=AOvVaw0sYtiMzCap-OTRLL3-Qmc_)
+
 - [The Uneven Effect of Airbnb on the Housing Market: Evidence Across and Within Italian Cities](https://onlinelibrary.wiley.com/doi/10.1111/jors.12737)
 
 - [The Impact of Short-Term Rentals on Housing
