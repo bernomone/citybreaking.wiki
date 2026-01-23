@@ -1,5 +1,6 @@
 # References and interesting material
 
+- https://irpimedia.irpi.eu/cittainaffitto-salari-e-affitti-citta-insostenibili/
 - [CHI GESTISCE 
 DAVVERO IL 
 MERCATO AIRBNB? Gli affitti brevi in Italia dal 
